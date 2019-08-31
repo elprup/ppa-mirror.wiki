@@ -56,4 +56,12 @@ flask docs https://flask.palletsprojects.com/en/1.1.x/quickstart/#a-minimal-appl
 
 get file size https://stackoverflow.com/questions/6591931/getting-file-size-in-python
 
+version compare https://stackoverflow.com/questions/11887762/how-do-i-compare-version-numbers-in-python
 
+wget command with proxy https://stackoverflow.com/questions/11211705/how-to-set-proxy-for-wget
+
+use proxy with requests https://stackoverflow.com/questions/8287628/proxies-with-python-requests-module
+
+## misc
+
+proxy list https://proxy.coderbusy.com/
